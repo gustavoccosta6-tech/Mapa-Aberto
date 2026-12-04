@@ -1,0 +1,9 @@
+pensar/planejar em um site de empresa verdadeira
+
+colher informações reais/fotos da empresa
+
+ter a autorazação do uso e imagem e informações da empresa (lgpd)
+
+construir o site no vscode completo mais campos de formulário para interesse em cotação
+
+publicar no github
